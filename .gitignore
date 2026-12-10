@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+results/data_cache/
+docs/figures/*.pdf
+.DS_Store
+Thumbs.db

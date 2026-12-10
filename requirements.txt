@@ -1,0 +1,13 @@
+# Core dependencies (offline verification, report summary, and figure generation)
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+nbformat>=5.9
+
+# Inference dependencies (only required to re-run Qwen3 experiments on GPU)
+torch>=2.2
+transformers>=4.51
+datasets>=2.19
+accelerate>=0.30
+scikit-learn>=1.4
+huggingface_hub>=0.23
