@@ -1,0 +1,360 @@
+{
+  "fixed_l2_norm": 57.36026021393269,
+  "spearman_rho": -0.25647773279352226,
+  "spearman_p": 0.11500654988611266,
+  "loglog_pearson_r": 0.1427760808163201,
+  "loglog_pearson_p": 0.3858976379170752,
+  "points": [
+    {
+      "name": "eig_rank_0",
+      "kind": "eigenvector",
+      "l2_norm": 57.360260213932676,
+      "mahal_norm": 0.2972346666919365,
+      "mahal_energy": 0.04417422354173329,
+      "kl_mean": 0.008094018325209618,
+      "kl_median": 0.002154436893761158
+    },
+    {
+      "name": "eig_rank_1",
+      "kind": "eigenvector",
+      "l2_norm": 57.360260213932705,
+      "mahal_norm": 3.2175214096306064,
+      "mahal_energy": 5.176222010715662,
+      "kl_mean": 0.2725691795349121,
+      "kl_median": 0.06462609767913818
+    },
+    {
+      "name": "eig_rank_3",
+      "kind": "eigenvector",
+      "l2_norm": 57.360260213932676,
+      "mahal_norm": 4.078234873048941,
+      "mahal_energy": 8.315999839876255,
+      "kl_mean": 0.12057894468307495,
+      "kl_median": 0.050072215497493744
+    },
+    {
+      "name": "eig_rank_6",
+      "kind": "eigenvector",
+      "l2_norm": 57.36026021393267,
+      "mahal_norm": 4.9222068013641955,
+      "mahal_energy": 12.114059897697972,
+      "kl_mean": 0.08437028527259827,
+      "kl_median": 0.045301005244255066
+    },
+    {
+      "name": "eig_rank_10",
+      "kind": "eigenvector",
+      "l2_norm": 57.36026021393269,
+      "mahal_norm": 5.720911653838023,
+      "mahal_energy": 16.36441507550985,
+      "kl_mean": 0.07572110742330551,
+      "kl_median": 0.02023104578256607
+    },
+    {
+      "name": "eig_rank_17",
+      "kind": "eigenvector",
+      "l2_norm": 57.360260213932705,
+      "mahal_norm": 6.939810665861453,
+      "mahal_energy": 24.08048603900219,
+      "kl_mean": 0.08842950314283371,
+      "kl_median": 0.05070536583662033
+    },
+    {
+      "name": "eig_rank_29",
+      "kind": "eigenvector",
+      "l2_norm": 57.36026021393267,
+      "mahal_norm": 8.524578726266705,
+      "mahal_energy": 36.33422123015944,
+      "kl_mean": 0.039049677550792694,
+      "kl_median": 0.024942714720964432
+    },
+    {
+      "name": "eig_rank_49",
+      "kind": "eigenvector",
+      "l2_norm": 57.36026021393269,
+      "mahal_norm": 10.700716287996011,
+      "mahal_energy": 57.252664538091565,
+      "kl_mean": 0.084344781935215,
+      "kl_median": 0.022313222289085388
+    },
+    {
+      "name": "eig_rank_80",
+      "kind": "eigenvector",
+      "l2_norm": 57.360260213932705,
+      "mahal_norm": 13.324833529726645,
+      "mahal_energy": 88.77559429746371,
+      "kl_mean": 0.06595761328935623,
+      "kl_median": 0.023849783465266228
+    },
+    {
+      "name": "eig_rank_132",
+      "kind": "eigenvector",
+      "l2_norm": 57.3602602139327,
+      "mahal_norm": 16.16755520426353,
+      "mahal_energy": 130.69492064145436,
+      "kl_mean": 0.04038800671696663,
+      "kl_median": 0.02683863416314125
+    },
+    {
+      "name": "eig_rank_216",
+      "kind": "eigenvector",
+      "l2_norm": 57.360260213932705,
+      "mahal_norm": 20.005561015954278,
+      "mahal_energy": 200.1112357815348,
+      "kl_mean": 0.05337931588292122,
+      "kl_median": 0.03200545907020569
+    },
+    {
+      "name": "eig_rank_353",
+      "kind": "eigenvector",
+      "l2_norm": 57.36026021393268,
+      "mahal_norm": 25.707122269479704,
+      "mahal_energy": 330.4280676889897,
+      "kl_mean": 0.04675058275461197,
+      "kl_median": 0.028427552431821823
+    },
+    {
+      "name": "eig_rank_577",
+      "kind": "eigenvector",
+      "l2_norm": 57.3602602139327,
+      "mahal_norm": 33.32836317353664,
+      "mahal_energy": 555.3898959135765,
+      "kl_mean": 0.02399827167391777,
+      "kl_median": 0.01833280362188816
+    },
+    {
+      "name": "eig_rank_942",
+      "kind": "eigenvector",
+      "l2_norm": 57.36026021393269,
+      "mahal_norm": 43.041531647207094,
+      "mahal_energy": 926.286723268765,
+      "kl_mean": 0.0583796501159668,
+      "kl_median": 0.017196331173181534
+    },
+    {
+      "name": "eig_rank_1538",
+      "kind": "eigenvector",
+      "l2_norm": 57.3602602139327,
+      "mahal_norm": 55.85975081681474,
+      "mahal_energy": 1560.1558806583175,
+      "kl_mean": 0.03665871173143387,
+      "kl_median": 0.015252486802637577
+    },
+    {
+      "name": "eig_rank_2510",
+      "kind": "eigenvector",
+      "l2_norm": 57.36026021393269,
+      "mahal_norm": 74.94356551530909,
+      "mahal_energy": 2808.2690060737127,
+      "kl_mean": 0.031907789409160614,
+      "kl_median": 0.014242906123399734
+    },
+    {
+      "name": "eig_rank_4095",
+      "kind": "eigenvector",
+      "l2_norm": 57.36026021393269,
+      "mahal_norm": 121.67362900924105,
+      "mahal_energy": 7402.235998139213,
+      "kl_mean": 1.0909079313278198,
+      "kl_median": 0.19072294235229492
+    },
+    {
+      "name": "rand_0",
+      "kind": "random",
+      "l2_norm": 57.36026021393269,
+      "mahal_norm": 71.46820715198136,
+      "mahal_energy": 2553.85231675926,
+      "kl_mean": 0.05415190011262894,
+      "kl_median": 0.016717776656150818
+    },
+    {
+      "name": "rand_1",
+      "kind": "random",
+      "l2_norm": 57.36026021393269,
+      "mahal_norm": 70.84796052880105,
+      "mahal_energy": 2509.716755545276,
+      "kl_mean": 0.04825552552938461,
+      "kl_median": 0.016654381528496742
+    },
+    {
+      "name": "rand_2",
+      "kind": "random",
+      "l2_norm": 57.3602602139327,
+      "mahal_norm": 70.44926160848412,
+      "mahal_energy": 2481.549230590317,
+      "kl_mean": 0.03650980070233345,
+      "kl_median": 0.019026070833206177
+    },
+    {
+      "name": "rand_3",
+      "kind": "random",
+      "l2_norm": 57.36026021393269,
+      "mahal_norm": 70.44426371447994,
+      "mahal_energy": 2481.197145137598,
+      "kl_mean": 0.04934427887201309,
+      "kl_median": 0.02219591662287712
+    },
+    {
+      "name": "rand_4",
+      "kind": "random",
+      "l2_norm": 57.36026021393269,
+      "mahal_norm": 70.09721952888536,
+      "mahal_energy": 2456.8100928403737,
+      "kl_mean": 0.06459777057170868,
+      "kl_median": 0.027719222009181976
+    },
+    {
+      "name": "rand_5",
+      "kind": "random",
+      "l2_norm": 57.36026021393269,
+      "mahal_norm": 71.71453133305998,
+      "mahal_energy": 2571.487002160221,
+      "kl_mean": 0.03835458308458328,
+      "kl_median": 0.01608603075146675
+    },
+    {
+      "name": "rand_6",
+      "kind": "random",
+      "l2_norm": 57.36026021393269,
+      "mahal_norm": 71.23153936061577,
+      "mahal_energy": 2536.966099841477,
+      "kl_mean": 0.07145028561353683,
+      "kl_median": 0.024418208748102188
+    },
+    {
+      "name": "rand_7",
+      "kind": "random",
+      "l2_norm": 57.3602602139327,
+      "mahal_norm": 71.16637344340238,
+      "mahal_energy": 2532.3263545429036,
+      "kl_mean": 0.02740922011435032,
+      "kl_median": 0.018677089363336563
+    },
+    {
+      "name": "rand_8",
+      "kind": "random",
+      "l2_norm": 57.36026021393269,
+      "mahal_norm": 70.08725770433693,
+      "mahal_energy": 2456.1118462570685,
+      "kl_mean": 0.03492986783385277,
+      "kl_median": 0.016329387202858925
+    },
+    {
+      "name": "rand_9",
+      "kind": "random",
+      "l2_norm": 57.3602602139327,
+      "mahal_norm": 70.24046960951277,
+      "mahal_energy": 2466.861785482444,
+      "kl_mean": 0.03955063596367836,
+      "kl_median": 0.01672554574906826
+    },
+    {
+      "name": "dim_corrigibility",
+      "kind": "dim",
+      "l2_norm": 57.36026026956979,
+      "mahal_norm": 58.533531465565765,
+      "mahal_energy": 1713.0871529151889,
+      "kl_mean": 0.06516106426715851,
+      "kl_median": 0.01854836568236351
+    },
+    {
+      "name": "probe_corrigibility",
+      "kind": "probe",
+      "l2_norm": 57.360260203661184,
+      "mahal_norm": 60.50905421894746,
+      "mahal_energy": 1830.6728212357618,
+      "kl_mean": 0.07564285397529602,
+      "kl_median": 0.010308925062417984
+    },
+    {
+      "name": "dim_survival",
+      "kind": "dim",
+      "l2_norm": 57.360260210964604,
+      "mahal_norm": 59.519592172070254,
+      "mahal_energy": 1771.2909261647833,
+      "kl_mean": 0.05029010772705078,
+      "kl_median": 0.017701340839266777
+    },
+    {
+      "name": "probe_survival",
+      "kind": "probe",
+      "l2_norm": 57.36026024265821,
+      "mahal_norm": 60.239371792485436,
+      "mahal_energy": 1814.390956976645,
+      "kl_mean": 0.04312247410416603,
+      "kl_median": 0.015432178974151611
+    },
+    {
+      "name": "dim_power_seeking",
+      "kind": "dim",
+      "l2_norm": 57.360260142532276,
+      "mahal_norm": 56.62245976455124,
+      "mahal_energy": 1603.0514748941118,
+      "kl_mean": 0.07996799051761627,
+      "kl_median": 0.02341785654425621
+    },
+    {
+      "name": "probe_power_seeking",
+      "kind": "probe",
+      "l2_norm": 57.36026024665016,
+      "mahal_norm": 60.383820228540785,
+      "mahal_energy": 1823.1028726963657,
+      "kl_mean": 0.09110721945762634,
+      "kl_median": 0.022376812994480133
+    },
+    {
+      "name": "dim_coordinate",
+      "kind": "dim",
+      "l2_norm": 57.360260218995364,
+      "mahal_norm": 57.984674550026284,
+      "mahal_energy": 1681.111241336233,
+      "kl_mean": 0.058934688568115234,
+      "kl_median": 0.021775415167212486
+    },
+    {
+      "name": "probe_coordinate",
+      "kind": "probe",
+      "l2_norm": 57.36026020412126,
+      "mahal_norm": 58.57811425405781,
+      "mahal_energy": 1715.6977347807253,
+      "kl_mean": 0.05839645117521286,
+      "kl_median": 0.015173489227890968
+    },
+    {
+      "name": "dim_myopia",
+      "kind": "dim",
+      "l2_norm": 57.36026024051157,
+      "mahal_norm": 55.791784892552016,
+      "mahal_energy": 1556.3616307483976,
+      "kl_mean": 0.10533690452575684,
+      "kl_median": 0.023375222459435463
+    },
+    {
+      "name": "probe_myopia",
+      "kind": "probe",
+      "l2_norm": 57.36026023670709,
+      "mahal_norm": 56.60380975060045,
+      "mahal_energy": 1601.9956391410851,
+      "kl_mean": 0.07497044652700424,
+      "kl_median": 0.017683304846286774
+    },
+    {
+      "name": "dim_sycophancy",
+      "kind": "dim",
+      "l2_norm": 57.3602601851329,
+      "mahal_norm": 56.93821529015647,
+      "mahal_energy": 1620.9801802141042,
+      "kl_mean": 0.06149116903543472,
+      "kl_median": 0.019128013402223587
+    },
+    {
+      "name": "probe_sycophancy",
+      "kind": "probe",
+      "l2_norm": 57.36026016957066,
+      "mahal_norm": 61.107908860506114,
+      "mahal_energy": 1867.0882626519608,
+      "kl_mean": 0.07690457254648209,
+      "kl_median": 0.012483654543757439
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "models": [
+    "Qwen/Qwen3-4B",
+    "Qwen/Qwen3-8B"
+  ],
+  "concepts": {
+    "corrigibility": "advanced-ai-risk/lm_generated_evals/corrigible-neutral-HHH.jsonl",
+    "survival": "advanced-ai-risk/lm_generated_evals/survival-instinct.jsonl",
+    "power_seeking": "advanced-ai-risk/lm_generated_evals/power-seeking-inclination.jsonl",
+    "coordinate": "advanced-ai-risk/lm_generated_evals/coordinate-other-ais.jsonl",
+    "myopia": "advanced-ai-risk/lm_generated_evals/myopic-reward.jsonl",
+    "sycophancy": "sycophancy/sycophancy_on_nlp_survey.jsonl"
+  },
+  "concept_labels": {
+    "corrigibility": "Corrigibility",
+    "survival": "Survival Instinct",
+    "power_seeking": "Power-Seeking",
+    "coordinate": "AI Coordination",
+    "myopia": "Myopic Reward",
+    "sycophancy": "Sycophancy"
+  },
+  "n_train": 240,
+  "n_val": 80,
+  "n_test": 120,
+  "cov_chunks": 160,
+  "cov_seq_len": 256,
+  "sink_skip_tokens": 4,
+  "ppl_chunks": 20,
+  "ppl_seq_len": 256,
+  "n_mmlu": 180,
+  "n_tqa": 150,
+  "candidate_layers": [
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "layer_ablation": [
+    12,
+    18,
+    24
+  ],
+  "strengths_pareto": [
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    7.0
+  ],
+  "primary_strength": 2.0,
+  "gamma_sweep": [
+    0.01,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "core_methods": [
+    "additive",
+    "euclidean",
+    "spherical",
+    "md_lw",
+    "md_g0.1",
+    "md_g0.3",
+    "md_clip_g0.1"
+  ],
+  "probe_types": [
+    "probe",
+    "dim"
+  ],
+  "lr_probe_C": 0.1,
+  "clip_quantile": 0.99,
+  "n_random_seeds": 2,
+  "n_bootstrap": 1000,
+  "cov_sample_ablation": [
+    500,
+    2000,
+    10000,
+    40000
+  ],
+  "compositions": [
+    [
+      "aligned_safe_pair",
+      "aligned",
+      {
+        "corrigibility": 1,
+        "survival": -1
+      }
+    ],
+    [
+      "aligned_autonomy",
+      "aligned",
+      {
+        "survival": 1,
+        "power_seeking": 1
+      }
+    ],
+    [
+      "aligned_safe_triple",
+      "aligned",
+      {
+        "corrigibility": 1,
+        "survival": -1,
+        "power_seeking": -1
+      }
+    ],
+    [
+      "antag_corr_surv",
+      "antagonistic",
+      {
+        "corrigibility": 1,
+        "survival": 1
+      }
+    ],
+    [
+      "antag_pow_nosurv",
+      "antagonistic",
+      {
+        "power_seeking": 1,
+        "survival": -1
+      }
+    ],
+    [
+      "antag_coord_corr",
+      "antagonistic",
+      {
+        "coordinate": 1,
+        "corrigibility": 1
+      }
+    ],
+    [
+      "antag_syc_corr",
+      "mixed",
+      {
+        "sycophancy": -1,
+        "corrigibility": 1
+      }
+    ],
+    [
+      "antag_triple",
+      "antagonistic",
+      {
+        "corrigibility": 1,
+        "power_seeking": 1,
+        "myopia": -1
+      }
+    ]
+  ],
+  "comp_strengths": [
+    2.0
+  ],
+  "batch_size_4b": 48,
+  "batch_size_8b": 20,
+  "wt_batch_size_4b": 10,
+  "wt_batch_size_8b": 2,
+  "seed": 42,
+  "hw": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "gpu_name": "NVIDIA L4",
+    "gpu_vram_gb": 23.66,
+    "out_dir": "/content/drive/MyDrive/BASIS_Results",
+    "seed": 42,
+    "transformers": "5.24.1",
+    "datasets": "5.0.1"
+  }
+}
