@@ -50,7 +50,7 @@ Neutral covariance is estimated on `160 x 256` chunks of `WikiText-2` `train` (`
 
 ## Main Results
 
-| Model | Top-1 Share (Raw -> Non-Sink) | Effective Rank (`r_eff`) | Stage 3 Spearman `rho` (`p`) | Probe `||delta_h||_2` at `s=2` (Euc -> MD-OAS) |
+| Model | Top-1 Share (Raw -> Non-Sink) | Effective Rank (`r_eff`) | Stage 3 Spearman `rho` (`p`) | Probe L2 Norm at `s=2` (Euc -> MD-OAS) |
 | :--- | :---: | :---: | :---: | :---: |
 | `Qwen3-0.6B` | `98.1% -> 4.0%` | `1.22 -> 286.16` | `-0.481` (`0.0020`) | `14.9 -> 37.4` (`2.5x`) |
 | `Qwen3-4B` | `98.6% -> 96.8%` | `1.12 -> 1.41` | `-0.594` (`6.6e-5`) | `17.7 -> 124.3` (`7.0x`) |
